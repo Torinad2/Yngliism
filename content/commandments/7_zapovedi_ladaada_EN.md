@@ -4,6 +4,7 @@ title: "Commandments of Ladaad"
 description: "Commandments of Ladaad"
 order: 7
 status: published
+language: en
 ---
 
 1. May the Family Union, strengthened by the Ancient Faith of the Forefathers, be founded upon the great principle bearing the Spiritual Swastika as an ancient symbol of Harmony, Creation, and the Eternal Cycle of Life.

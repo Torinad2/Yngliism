@@ -4,6 +4,7 @@ title: "Commandments of Tarkh Dazhdbog"
 description: "Commandments of Tarkh Dazhdbog"
 order: 9
 status: published
+language: en
 ---
 
 1. May those who have received the blessing of God Perun for their Family Union be free from both Rati and Fatta.

@@ -4,6 +4,7 @@ title: "Commandments of Chislobog"
 description: "Commandments of Chislobog"
 order: 8
 status: published
+language: en
 ---
 
 1. May those born in Ramhat bring Harmony to all children born during the rest of the Year.

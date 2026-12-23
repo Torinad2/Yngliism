@@ -4,6 +4,7 @@ title: "Commandments of Stribog"
 description: "Commandments of Stribog"
 order: 5
 status: published
+language: en
 ---
 
 1. May the Spiritual Family Union be sanctified by all the Elements and the Heavenly Gods.

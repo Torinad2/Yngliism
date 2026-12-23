@@ -4,6 +4,7 @@ title: "Commandments of Svarog"
 description: "Commandments of Svarog"
 order: 2
 status: published
+language: en
 ---
 
 1. Honor one another. Let sons honor their Mothers and Fathers, and let husbands and wives live together in harmony.

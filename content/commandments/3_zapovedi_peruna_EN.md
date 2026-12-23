@@ -4,6 +4,7 @@ title: "Commandments of Perun"
 description: "Commandments of Perun"
 order: 3
 status: published
+language: en
 ---
 
 1. Honor your Parents and care for them in their old age, for just as you care for them, so shall your children care for you...

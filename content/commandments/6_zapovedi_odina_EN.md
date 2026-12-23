@@ -4,6 +4,7 @@ title: "Commandments of Odin"
 description: "Commandments of Odin"
 order: 6
 status: published
+language: en
 ---
 
 1. May the Family Union be founded upon mutual Love, consent, and Wisdom, so that the spouses may create a strong family and continue their ancient Lineage.

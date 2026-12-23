@@ -4,6 +4,7 @@ title: "Commandments of Lada the Divine Mother"
 description: "Commandments of Lada the Divine Mother"
 order: 4
 status: published
+language: en
 ---
 
 1. May the firstborn children of the Lineage, blessed by Svarog, enter into a Family Union when they have reached the Years of Wisdom.
