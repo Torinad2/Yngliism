@@ -10,7 +10,16 @@ export type Language = (typeof languages)[number];
 // RU: Доступные разделы сайта.
 // EN: Available website sections.
 //
-export const routes = ["home", "commandments"] as const;
+export const routes = [
+  "home",
+  "articles",
+  "asgard_teachings",
+  "commandments",
+  "culture",
+  "dictionary",
+  "gods",
+  "vedy",
+] as const;
 
 export type Section = (typeof routes)[number];
 
@@ -28,7 +37,16 @@ export const copy = {
   ru: {
     // RU: Главное меню.
     // EN: Main navigation.
-    nav: ["Главная", "Заповеди"],
+    nav: [
+      "Главная",
+      "Статьи",
+      "Уроки Асгарда",
+      "Заповеди",
+      "Культура",
+      "Словарь",
+      "Боги",
+      "Веды",
+    ],
 
     // RU: Главная страница.
     // EN: Home page.
@@ -46,7 +64,16 @@ export const copy = {
   en: {
     // RU: Главное меню.
     // EN: Main navigation.
-    nav: ["Home", "Commandments"],
+    nav: [
+      "Home",
+      "Articles",
+      "Asgard Teachings",
+      "Commandments",
+      "Culture",
+      "Dictionary",
+      "Gods",
+      "Vedas",
+    ],
 
     // RU: Главная страница.
     // EN: Home page.
@@ -64,7 +91,16 @@ export const copy = {
   es: {
     // RU: Главное меню.
     // EN: Main navigation.
-    nav: ["Inicio", "Mandamientos"],
+    nav: [
+      "Inicio",
+      "Artículos",
+      "Enseñanzas de Asgard",
+      "Mandamientos",
+      "Cultura",
+      "Diccionario",
+      "Dioses",
+      "Vedas",
+    ],
 
     // RU: Главная страница.
     // EN: Home page.

@@ -11,17 +11,35 @@ export const siteUrl = "https://yngliism.com";
 export const sectionNames: Record<Language, Record<Section, string>> = {
   ru: {
     home: "Главная",
+    articles: "Статьи",
+    asgard_teachings: "Уроки Асгарда",
     commandments: "Заповеди",
+    culture: "Культура",
+    dictionary: "Словарь",
+    gods: "Боги",
+    vedy: "Веды",
   },
 
   en: {
     home: "Home",
+    articles: "Articles",
+    asgard_teachings: "Asgard Teachings",
     commandments: "Commandments",
+    culture: "Culture",
+    dictionary: "Dictionary",
+    gods: "Gods",
+    vedy: "Vedas",
   },
 
   es: {
     home: "Inicio",
+    articles: "Artículos",
+    asgard_teachings: "Enseñanzas de Asgard",
     commandments: "Mandamientos",
+    culture: "Cultura",
+    dictionary: "Diccionario",
+    gods: "Dioses",
+    vedy: "Vedas",
   },
 };
 
