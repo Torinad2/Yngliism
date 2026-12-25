@@ -3,7 +3,13 @@ import Link from "next/link";
 import SiteShell from "./SiteShell";
 import CommandmentsList from "./CommandmentsList";
 
-import { copy, sectionUrl, type Language, type Section } from "@/lib/i18n";
+import {
+  copy,
+  sectionUrl,
+  sectionLabel,
+  type Language,
+  type Section,
+} from "@/lib/i18n";
 
 import { getSectionContent } from "@/lib/section-content";
 
@@ -65,7 +71,7 @@ export default function SectionPage({
             {/* RU: Кнопка перехода к заповедям. */}
             {/* EN: Button linking to the commandments. */}
             <Link className="primary" href={sectionUrl(lang, "commandments")}>
-              {t.nav[1]} ↗
+              {sectionLabel(lang, "commandments")} ↗
             </Link>
           </div>
 

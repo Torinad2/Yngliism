@@ -1,47 +1,10 @@
 import type { Metadata } from "next";
 
-import { languages, type Language, type Section } from "./i18n";
+import { languages, sectionLabel, type Language, type Section } from "./i18n";
 
 // RU: Основной адрес сайта.
 // EN: Main website URL.
 export const siteUrl = "https://yngliism.com";
-
-// RU: Названия доступных разделов на всех языках.
-// EN: Names of available sections in all languages.
-export const sectionNames: Record<Language, Record<Section, string>> = {
-  ru: {
-    home: "Главная",
-    articles: "Статьи",
-    asgard_teachings: "Уроки Асгарда",
-    commandments: "Заповеди",
-    culture: "Культура",
-    dictionary: "Словарь",
-    gods: "Боги",
-    vedy: "Веды",
-  },
-
-  en: {
-    home: "Home",
-    articles: "Articles",
-    asgard_teachings: "Asgard Teachings",
-    commandments: "Commandments",
-    culture: "Culture",
-    dictionary: "Dictionary",
-    gods: "Gods",
-    vedy: "Vedas",
-  },
-
-  es: {
-    home: "Inicio",
-    articles: "Artículos",
-    asgard_teachings: "Enseñanzas de Asgard",
-    commandments: "Mandamientos",
-    culture: "Cultura",
-    dictionary: "Diccionario",
-    gods: "Dioses",
-    vedy: "Vedas",
-  },
-};
 
 // RU: Формируем URL раздела на выбранном языке.
 // EN: Generate a localized section URL.
@@ -55,7 +18,7 @@ export function localizedMetadata(lang: Language, section: Section): Metadata {
   // RU: Получаем путь и заголовок текущей страницы.
   // EN: Get the current page path and title.
   const pagePath = sectionPath(lang, section);
-  const title = sectionNames[lang][section];
+  const title = sectionLabel(lang, section);
 
   // RU: Формируем описание на выбранном языке.
   // EN: Generate a description in the selected language.

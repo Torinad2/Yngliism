@@ -123,3 +123,9 @@ export const copy = {
 export function sectionUrl(lang: Language, section: Section): string {
   return `/${lang}/${section === "home" ? "" : `${section}/`}`;
 }
+
+// RU: Получаем название раздела.
+// EN: Get the localized section name.
+export function sectionLabel(lang: Language, section: Section): string {
+  return copy[lang].nav[routes.indexOf(section)];
+}

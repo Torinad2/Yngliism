@@ -6,6 +6,7 @@ import {
   languages,
   navRoutes,
   sectionUrl,
+  sectionLabel,
   type Language,
   type Section,
 } from "@/lib/i18n";
@@ -16,11 +17,17 @@ type SiteShellProps = {
   lang: Language;
   active: Section;
   children: ReactNode;
+  articleSlug?: string;
 };
 
 // RU: Основной компонент сайта: шапка, меню, контент и футер.
 // EN: Main website component: header, navigation, content, and footer.
-export default function SiteShell({ lang, active, children }: SiteShellProps) {
+export default function SiteShell({
+  lang,
+  active,
+  children,
+  articleSlug,
+}: SiteShellProps) {
   // RU: Получаем переводы интерфейса для выбранного языка.
   // EN: Get interface translations for the selected language.
   const t = copy[lang];
@@ -47,13 +54,13 @@ export default function SiteShell({ lang, active, children }: SiteShellProps) {
                 : "Main navigation"
           }
         >
-          {navRoutes.map((route, i) => (
+          {navRoutes.map((route) => (
             <Link
               key={route}
               href={sectionUrl(lang, route)}
               aria-current={active === route ? "page" : undefined}
             >
-              {t.nav[i]}
+              {sectionLabel(lang, route)}
             </Link>
           ))}
         </nav>
@@ -64,7 +71,9 @@ export default function SiteShell({ lang, active, children }: SiteShellProps) {
           {languages.map((language) => {
             // RU: Сохраняем текущий раздел при смене языка.
             // EN: Preserve the current section when switching languages.
-            const href = sectionUrl(language, active);
+            const href = articleSlug
+              ? `${sectionUrl(language, active)}${articleSlug}/`
+              : sectionUrl(language, active);
 
             return (
               <Link
